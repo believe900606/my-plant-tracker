@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 
 // ★ 已填入你的 Google Apps Script 網頁應用程式網址
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw6Hxvv_rR15SG-S4t_VCMR_MzT8VhtmGUIJ5SwWu8uh3Bp7qawbox4uloOuGRoTw/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw6Hxvv_rRl5SG-S4t_VCMR_MzT8VhtmGUlj5SwWu0uh3Bp7qawmboX4uloUuGRoTw/exec";
 
 const SEED_CATEGORIES = ['蔬菜類', '水果類', '香草類', '水耕芽菜', '花卉觀葉', '其他'];
 const PLANT_STATUS = ['播種/催芽中', '育苗期', '生長期', '可採收', '已結束'];
